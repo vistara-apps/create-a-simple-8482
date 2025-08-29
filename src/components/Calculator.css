@@ -1,0 +1,23 @@
+.calculator {
+  background: #000;
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+  width: 100%;
+  max-width: 320px;
+  margin: 0 auto;
+}
+
+.calculator-buttons {
+  margin-top: 20px;
+}
+
+.button-row {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.button-row:last-child {
+  margin-bottom: 0;
+}
